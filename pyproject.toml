@@ -18,6 +18,9 @@ dependencies = [
     "tenacity>=9,<10",
     "pyyaml>=6,<7",
     "githubkit>=0.16,<0.17",
+    # hishel 2.x drops CachePolicy, which githubkit 0.16 imports; an unlocked
+    # `pip install` (the generated run.yml) would otherwise resolve 2.x.
+    "hishel>=1,<2",
 ]
 
 [project.scripts]
